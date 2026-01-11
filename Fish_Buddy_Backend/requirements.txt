@@ -1,0 +1,7 @@
+tensorflow==2.20.0 # Use the version your system has available
+keras==3.10.0      # Use the minimum Keras 3.x required by TF 2.20.0
+numpy
+fastapi[all]
+uvicorn
+pillow
+python-multipart

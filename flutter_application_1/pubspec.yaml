@@ -1,0 +1,54 @@
+name: flutter_application_1
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if you plan to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.1 
+  http: ^1.2.1 
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the ⁠ analysis_options.yaml ⁠ file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+  flutter_image_compress: ^2.4.0
+  google_maps_flutter: ^2.6.1
+  geocoding: ^2.2.1
+  google_api_headers: ^5.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+ 
+  uses-material-design: true
+
+  # Add assets here (if any)
+  assets:
+    - assets/images/H1.png
+    - assets/images/I1.png
+    - assets/images/I3.png
+    - assets/images/L1.png
+    - assets/images/L2.png
+    - assets/images/1.jpeg
+    - assets/images/B1.png
+    - assets/images/I1.png
+    - assets/images/I2.png
+    - assets/images/login_bottom.png
+    - assets/images/main_bottom.png
+    - assets/images/main_top.png
+    - assets/images/T1.png
+    - assets/images/U1.png  
+    
+    

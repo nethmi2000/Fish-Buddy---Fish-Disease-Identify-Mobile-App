@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039064773848",
+    "project_id": "fishbuddy-93f07",
+    "storage_bucket": "fishbuddy-93f07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039064773848:android:a2ce09b47fab922413d3ad",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKLr8NkcI0JlrbiEK7K7F3qngWOi5Bqzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
